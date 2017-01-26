@@ -11,6 +11,7 @@ Other tools use configuration files where there is a lot of "magic" and is very 
 * **From your existing database** : Generate the backend from your existing database.
 * **Responsive design** : We used this bootstrap based design: [Dream](https://webthemez.com/free-bootstrap-admin-template-dream/)
 
+### Screenshots
 ![FoxiAdmin Crud Admin Generator](https://i37.servimg.com/u/f37/12/50/17/34/fa11.png)
 ***
 ##### Developed By [Abdelaziz Jribi](https://tn.linkedin.com/in/abdelazizjribi)
